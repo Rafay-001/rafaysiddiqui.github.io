@@ -27,6 +27,9 @@ Interactive Power BI dashboard analyzing workforce attrition patterns across dep
 **[Arctic Supplies BI Dashboard](https://github.com/Rafay-001/arctic-supplies-dashboard-Power-BI)**
 Multi-page Power BI dashboard covering executive summary, product/order analysis, and manager performance for a supply chain business — built as part of my MSc coursework at HSE University.
 
+**[Restaurant Tipping Behaviour Report](https://github.com/Rafay-001/tips_data_analyst_report)**
+Statistical report on 244 restaurant bills: distributions, hypothesis tests, correlation and multiple regression to find what drives tip size. Python, SciPy, statsmodels, Seaborn.
+
 ---
 
 ## Certifications

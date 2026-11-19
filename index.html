@@ -516,6 +516,64 @@ dialog.lb button { font: 600 14px/1 var(--f-body); background: #e9ecf1; color: #
           </div>
         </div>
       </article>
+
+      <!-- 5. Tips -->
+      <article class="case">
+        <div class="case-text">
+          <div class="tags"><span class="tag">Python</span><span class="tag">SciPy</span><span class="tag">statsmodels</span><span class="tag">Seaborn</span><span class="tag plain">Statistical testing</span></div>
+          <h3>Restaurant Tipping Behaviour Report</h3>
+          <p class="summary">A full statistical report on 244 restaurant bills. It covers composition, distribution, group comparisons and relationships, and asks what actually drives the size of a tip.</p>
+          <div class="facts">
+            <div class="fact"><b class="hot">~16%</b><span>typical tip rate, the same across sex, smoking, day and meal</span></div>
+            <div class="fact"><b>r = 0.68</b><span>correlation between bill and tip</span></div>
+            <div class="fact"><b>+9.3&cent;</b><span>extra tip for each extra $1 on the bill</span></div>
+            <div class="fact"><b>R&sup2; = 0.47</b><span>tip variation explained by bill and party size</span></div>
+          </div>
+          <p>The key finding: groups differ in how much they spend, not in how generously they tip. To raise tip income, grow the bill through dinner service, larger parties and weekend traffic.</p>
+          <details>
+            <summary>Method</summary>
+            <div class="inner">
+              <ol>
+                <li>Checked data quality and derived tip % and bill per person.</li>
+                <li>Tested normality with Shapiro-Wilk and Q-Q plots; bill and tip are roughly log-normal.</li>
+                <li>Compared groups with Welch t-tests and ANOVA, each confirmed by Mann-Whitney U or Kruskal-Wallis.</li>
+                <li>Measured relationships with Pearson and Spearman correlation and chi-square tests.</li>
+                <li>Fitted a multiple regression of tip on bill and party size, then checked residual diagnostics.</li>
+              </ol>
+            </div>
+          </details>
+          <details>
+            <summary>Limitations</summary>
+            <div class="inner">
+              <ul class="points">
+                <li>Small subgroups (Friday, parties of 1, 5 and 6) give unreliable estimates.</li>
+                <li>Day and meal time are almost perfectly confounded.</li>
+                <li>Observational data, so the associations are not proof of cause.</li>
+                <li>Service quality, a likely driver of tips, is not in the data.</li>
+              </ul>
+            </div>
+          </details>
+          <div class="links">
+            <a href="https://github.com/Rafay-001/tips_data_analyst_report" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://github.com/Rafay-001/tips_data_analyst_report/blob/main/report.md" target="_blank" rel="noopener">Full report ↗</a>
+            <a href="https://github.com/Rafay-001/tips_data_analyst_report/blob/main/scripts/01_data_analysis.ipynb" target="_blank" rel="noopener">Notebook ↗</a>
+          </div>
+        </div>
+        <div class="case-media">
+          <button class="shot" type="button" data-full="assets/img/tips-bill-vs-tip.webp" data-caption="Bigger bills earn bigger tips, but the tip rate falls as bills grow">
+            <img src="assets/img/tips-bill-vs-tip.webp" width="1600" height="618" alt="Scatter plots: tip rises with total bill (r = 0.68), while tip percentage falls as bills grow" loading="lazy"><span class="cap">Bill vs tip</span>
+          </button>
+          <button class="shot" type="button" data-full="assets/img/tips-by-group.webp" data-caption="Tip percentage by sex, smoker, day and meal time">
+            <img src="assets/img/tips-by-group.webp" width="1600" height="547" alt="Box plots of tip percentage by sex, smoker, day and time, all centred around 15 to 17 percent" loading="lazy"><span class="cap">Tip % by group</span>
+          </button>
+          <div class="thumbs">
+            <button class="shot" type="button" data-full="assets/img/tips-distributions.webp" data-caption="Distributions of bill, tip and tip percentage"><img src="assets/img/tips-distributions.webp" width="1600" height="687" alt="Histograms and box plots of bill, tip and tip percentage" loading="lazy"><span class="cap">Distributions</span></button>
+            <button class="shot" type="button" data-full="assets/img/tips-correlation.webp" data-caption="Pearson and Spearman correlation matrices"><img src="assets/img/tips-correlation.webp" width="1600" height="659" alt="Pearson and Spearman correlation heatmaps" loading="lazy"><span class="cap">Correlation</span></button>
+            <button class="shot" type="button" data-full="assets/img/tips-party-size.webp" data-caption="Tip amount and tip rate by party size"><img src="assets/img/tips-party-size.webp" width="1600" height="561" alt="Tip amount and tip rate by party size" loading="lazy"><span class="cap">Party size</span></button>
+            <button class="shot" type="button" data-full="assets/img/tips-regression.webp" data-caption="Regression diagnostics"><img src="assets/img/tips-regression.webp" width="1600" height="469" alt="Regression residual diagnostics" loading="lazy"><span class="cap">Regression</span></button>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -526,7 +584,7 @@ dialog.lb button { font: 600 14px/1 var(--f-body); background: #e9ecf1; color: #
         <div class="skill"><span class="label">Business intelligence</span><h3>Power BI</h3>
           <ul><li>DAX &amp; time intelligence</li><li>Power Query (M)</li><li>Data visualisation</li><li>Executive reporting</li></ul></div>
         <div class="skill"><span class="label">Data &amp; analytics</span><h3>SQL &amp; Python</h3>
-          <ul><li>Pandas, NumPy</li><li>Matplotlib, Seaborn</li><li>Statistical analysis</li><li>Data modelling</li></ul></div>
+          <ul><li>Pandas, NumPy</li><li>Matplotlib, Seaborn</li><li>SciPy, statsmodels</li><li>Statistical testing &amp; regression</li><li>Data modelling</li></ul></div>
         <div class="skill"><span class="label">Modern data stack</span><h3>Fabric &amp; Databricks</h3>
           <ul><li>Microsoft Fabric</li><li>Databricks</li><li>ETL / ELT pipelines</li><li>Data governance</li></ul></div>
         <div class="skill"><span class="label">Domain focus</span><h3>People &amp; finance</h3>
