@@ -2,7 +2,7 @@
 
 ### Power BI & People Analytics Specialist
 
-Business Intelligence and Data Analyst with 3+ years of experience building enterprise Power BI dashboards and workforce analytics for a US-based professional services firm. MSc in Data Analytics for Business & Economics (HSE University, fully-funded Government Scholarship). Currently completing Microsoft Fabric Analytics Engineer (DP-600).
+Business Intelligence and Data Analyst with 3+ years of experience building enterprise Power BI dashboards and workforce analytics for a US-based professional services firm. MSc in Data Analytics for Business & Economics (HSE University, fully-funded Government Scholarship).
 
 📍 Based in Karachi, Pakistan — open to roles onsite/hybrid/remote in Pakistan, and to work-sponsored relocation to anywhere globally.
 
@@ -33,7 +33,6 @@ Statistical report on 244 restaurant bills: distributions, hypothesis tests, cor
 ---
 
 ## Certifications
-- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) — In Progress
 - Databricks Fundamentals Accreditation
 
 ---
